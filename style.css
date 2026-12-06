@@ -303,7 +303,7 @@ h1, h2, h3 {
     color: var(--blue);
     font-family: Georgia, serif;
     font-size: 5rem;
-    line-height: 0.8;
+    line-height: 0.01;
 }
 
 .motivation-card p {
